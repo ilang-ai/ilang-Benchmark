@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865111.svg)](https://doi.org/10.5281/zenodo.22865111)
 
+**What iLang is.** iLang is I Language, the native language of AI; in human terms, a protocol. The full statement is on [ilang.ai](https://ilang.ai/faq/).
+
 Comprehensive testing framework for evaluating iLang prompt compression against baseline natural language prompts. Protocol: [ilang.ai](https://ilang.ai) · Specification: [ilang.ai/spec/](https://ilang.ai/spec/)
 
 ## Sub-benchmarks
