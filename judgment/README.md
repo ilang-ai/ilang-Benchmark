@@ -1,6 +1,6 @@
 # iLang v5.0 Judgment Layer — Learnability Benchmark
 
-A reproducible test of one specific scientific claim from **SPEC-v5.0-PRE + PATCH-1**:
+A reproducible test of one specific scientific claim from **ilang-spec SPEC-v5.0.md (canon 5.1.3; the f_v5 mapping was frozen in the v5.0-pre PATCH-1 line)**:
 
 > Judgment can be modeled as vector composition over an 11-dimensional behavioral
 > manifold, and the reference mapping `f_v5` (11-dim vector → decision mode) is

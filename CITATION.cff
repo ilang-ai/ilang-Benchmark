@@ -19,8 +19,8 @@ authors:
 repository-code: "https://github.com/ilang-ai/ilang-Benchmark"
 url: "https://github.com/ilang-ai/ilang-Benchmark"
 license: MIT
-version: "1.0.0"
-date-released: "2026-09-21"
+version: "1.0.1"
+date-released: "2026-12-04"
 keywords:
   - benchmark
   - iLang

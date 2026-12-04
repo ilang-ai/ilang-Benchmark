@@ -211,10 +211,10 @@ MIT License - See LICENSE file
 
 ## Contact
 
-For questions or issues, contact the OpenClaw team or open an issue on GitHub.
+For questions or issues, open an issue on GitHub.
 
 ---
 
 **Version:** 1.0  
 **Last Updated:** 2026-05-08  
-**Maintainer:** OpenClaw
+**Maintainer:** iLang Inc.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-I-Lang Compression Benchmark Runner
-Executes 30 test cases comparing baseline vs I-Lang prompts across multiple models.
+iLang Compression Benchmark Runner
+Executes 30 test cases comparing baseline vs iLang prompts across multiple models.
 """
 
 import json
@@ -325,7 +325,7 @@ class BenchmarkRunner:
                 completed += 1
                 print(f"✓ {result_baseline.latency_seconds:.2f}s")
                 
-                # Run I-Lang
+                # Run iLang
                 print(f"  [{completed+1}/{total_tests}] {test_id} (ilang)...", end=" ")
                 result_ilang = self.run_single_test(test_case, model, "ilang")
                 self.results.append(result_ilang)
@@ -379,9 +379,9 @@ class BenchmarkRunner:
         print(f"\n=== SUMMARY ===")
         print(f"Total tests: {summary['total_tests']}")
         print(f"Avg latency (baseline): {summary['avg_latency_baseline']:.3f}s")
-        print(f"Avg latency (I-Lang): {summary['avg_latency_ilang']:.3f}s")
+        print(f"Avg latency (iLang): {summary['avg_latency_ilang']:.3f}s")
         print(f"Avg tokens (baseline): {summary['avg_tokens_baseline']:.1f}")
-        print(f"Avg tokens (I-Lang): {summary['avg_tokens_ilang']:.1f}")
+        print(f"Avg tokens (iLang): {summary['avg_tokens_ilang']:.1f}")
         if summary['token_savings_pct']:
             print(f"Token savings: {summary['token_savings_pct']:.1f}%")
         print(f"Parse errors: {summary['parse_errors']}")
@@ -391,7 +391,7 @@ class BenchmarkRunner:
 def main():
     import argparse
     
-    parser = argparse.ArgumentParser(description="I-Lang Compression Benchmark")
+    parser = argparse.ArgumentParser(description="iLang Compression Benchmark")
     parser.add_argument("--test-cases", default="test_cases.jsonl", help="Path to test cases JSONL")
     parser.add_argument("--models", nargs="+", default=["gpt-4o-mini"], help="Models to test")
     parser.add_argument("--hf-token", help="Hugging Face API token (or set HF_TOKEN env var)")

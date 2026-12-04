@@ -1,4 +1,4 @@
-# I-Lang Compression Benchmark — Status
+# iLang Compression Benchmark — Status
 
 **Current state:** harness complete and open. Headline numbers pending real-model runs.
 

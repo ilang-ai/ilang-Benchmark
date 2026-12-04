@@ -1,4 +1,4 @@
-# I-Lang Compression Benchmark - Delivery Package
+# iLang Compression Benchmark - Delivery Package
 
 **Generated:** 2026-05-08  
 **Version:** 1.0  
@@ -12,7 +12,7 @@
 ilang-benchmark/
 ├── README.md                      # Complete usage guide
 ├── requirements.txt               # Python dependencies
-├── test_cases.jsonl              # 30 test cases (baseline + I-Lang prompts)
+├── test_cases.jsonl              # 30 test cases (baseline + iLang prompts)
 ├── report_template.md            # Report template
 ├── data/                         # Synthetic test data (5 files)
 │   ├── news_article_1.txt
@@ -90,7 +90,7 @@ python3 scripts/generate_report.py \
 ### Each Test Case Includes
 
 - **Baseline prompt:** Natural language (verbose)
-- **I-Lang prompt:** Compressed syntax
+- **iLang prompt:** Compressed syntax
 - **Expected schema:** JSON schema for validation
 - **Assertions:** Field existence, format, semantic similarity
 
@@ -102,7 +102,7 @@ python3 scripts/generate_report.py \
 
 | Metric | Definition | Success Threshold |
 |--------|------------|-------------------|
-| **Token Savings** | (Baseline - I-Lang) / Baseline | ≥ 20% |
+| **Token Savings** | (Baseline - iLang) / Baseline | ≥ 20% |
 | **Structural Consistency** | Assertion pass rate | ≥ 95% |
 | **Semantic Similarity** | Cosine similarity (embeddings) | ≥ 0.75 |
 | **Parse Error Rate** | Malformed outputs | < 5% |
@@ -249,7 +249,7 @@ After running the benchmark, you will have:
 **Q: Can I run without Hugging Face?**  
 A: Yes, use `--mock` mode for testing framework without API calls.
 
-**Q: How do I add my own I-Lang compression tool?**  
+**Q: How do I add my own iLang compression tool?**  
 A: Replace `ilang_prompt` values in `test_cases.jsonl` with your tool's output.
 
 **Q: Can I test on local models?**  
@@ -292,5 +292,5 @@ The benchmark suite is **production-ready** and can be executed immediately.
 
 **Package Version:** 1.0  
 **Last Updated:** 2026-05-08  
-**Maintainer:** OpenClaw Team  
+**Maintainer:** iLang Inc.  
 **License:** MIT
